@@ -1,0 +1,89 @@
+{
+  "accuracy": 0.9733570159857904,
+  "macro_precision": 0.9795998198307487,
+  "macro_recall": 0.9575,
+  "macro_f1": 0.9677748551117822,
+  "per_class": {
+    "Potato___Early_blight": {
+      "precision": 0.961038961038961,
+      "recall": 0.9866666666666667,
+      "f1": 0.9736842105263157
+    },
+    "Potato___healthy": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1": 0.9565217391304348
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.9858156028368794,
+      "recall": 0.9266666666666666,
+      "f1": 0.9553264604810996
+    },
+    "Tomato___healthy": {
+      "precision": 0.9715447154471545,
+      "recall": 1.0,
+      "f1": 0.9855670103092783
+    }
+  },
+  "classes": [
+    "Potato___Early_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___healthy"
+  ],
+  "test_samples": 563,
+  "confusion_matrix": [
+    [
+      148,
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      22,
+      0,
+      1
+    ],
+    [
+      5,
+      0,
+      139,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      239
+    ]
+  ],
+  "history": {
+    "accuracy": [
+      0.7606118321418762,
+      0.9476099610328674
+    ],
+    "loss": [
+      0.6219738721847534,
+      0.17669330537319183
+    ],
+    "val_accuracy": [
+      0.960644006729126,
+      0.9731663465499878
+    ],
+    "val_loss": [
+      0.20756198465824127,
+      0.1171204149723053
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513
+    ]
+  },
+  "excluded_classes_from_clean_split": [
+    "Potato___Late_blight",
+    "Tomato___Late_blight"
+  ],
+  "evaluation_warning": "This clean duplicate-group split does not cover every dataset class; the reported metrics must not be presented as six-class performance.",
+  "promotion_decision": "do_not_replace_production_model_without_further_training"
+}

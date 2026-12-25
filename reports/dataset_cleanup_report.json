@@ -1,0 +1,120 @@
+{
+  "apply": false,
+  "corrupt_files": [],
+  "intra_class_duplicate_groups": 0,
+  "intra_class_duplicate_files": 0,
+  "cross_class_collision_groups": 1901,
+  "removed_files_count": 0,
+  "cross_class_collisions_sample": [
+    {
+      "sha256": "355d9ed5d0212dfc72eeda78118c55966febe086b60ff46fd7702766e92827d3",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\0003faa8-4b27-4c65-bf42-6d9e352ca1a5___RS_Late.B 4946.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\0003faa8-4b27-4c65-bf42-6d9e352ca1a5___RS_Late.B 4946.JPG"
+      ]
+    },
+    {
+      "sha256": "5c99f2f40da356465b10881acb21b64f0dc75daccf58b9dae567953c25fcfc9c",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\00355ec2-f12c-4015-b8f9-94354f69ce22___RS_Late.B 5311.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\00355ec2-f12c-4015-b8f9-94354f69ce22___RS_Late.B 5311.JPG"
+      ]
+    },
+    {
+      "sha256": "23b964de025c5db45bd692dd461e6b40377adaa8f13c7835ec83f3a8f565cf5d",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\005a2c1f-4e15-49e4-9e5c-61dc3ecf9708___RS_Late.B 5096.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\005a2c1f-4e15-49e4-9e5c-61dc3ecf9708___RS_Late.B 5096.JPG"
+      ]
+    },
+    {
+      "sha256": "a9eebda1ea65fee7d9f42f975d8b30f962b7a12c9ffa4f38ac9d95b3eda549a3",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\005e3b43-9050-47da-9498-f9ecdcc703b3___RS_Late.B 5104.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\005e3b43-9050-47da-9498-f9ecdcc703b3___RS_Late.B 5104.JPG"
+      ]
+    },
+    {
+      "sha256": "70b1ba8718a4d1ef490adbced041915bf6a711c35751af8e059de3f5503c829b",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\008ebb44-eb77-4843-b621-4b88b5df7d43___RS_Late.B 5188.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\008ebb44-eb77-4843-b621-4b88b5df7d43___RS_Late.B 5188.JPG"
+      ]
+    },
+    {
+      "sha256": "7468d78dc3f7bd368162e584b528860a117d549fc6ab68d5d8498fc360a3e0a8",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\00ce4c63-9913-4b16-898c-29f99acf0dc3___RS_Late.B 4982.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\00ce4c63-9913-4b16-898c-29f99acf0dc3___RS_Late.B 4982.JPG"
+      ]
+    },
+    {
+      "sha256": "0ca9bcb7fbb8b6edd736e09af3ec72e7f7c708475fd11e3a4b12033e909967ed",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\013f987a-9371-4763-a104-ea6f326e584b___GHLB2 Leaf 8556.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\013f987a-9371-4763-a104-ea6f326e584b___GHLB2 Leaf 8556.JPG"
+      ]
+    },
+    {
+      "sha256": "dc9d4c1f32f83d3bad493074a3ef54d4d0d707b6c51d2bcfa5b0fd90eee511e9",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\01425d17-4c97-46e3-b395-c1453b78ab78___GHLB2 Leaf 9100.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\01425d17-4c97-46e3-b395-c1453b78ab78___GHLB2 Leaf 9100.JPG"
+      ]
+    },
+    {
+      "sha256": "6bf7642118790f2b8a7f7baf35bb438e388fc61e754efdbb64c9d178cccf79a9",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\014d4972-1301-46d3-afc4-56470b774137___GHLB2 Leaf 8831.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\014d4972-1301-46d3-afc4-56470b774137___GHLB2 Leaf 8831.JPG"
+      ]
+    },
+    {
+      "sha256": "b522026f659f57fbb20f653b1ce1803c4819d5873932cc6d9109555258c284bd",
+      "labels": [
+        "Potato___Late_blight",
+        "Tomato___Late_blight"
+      ],
+      "files": [
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Potato___Late_blight\\014eee0c-8000-4762-b4b8-63ecc2fadc13___GHLB2ES Leaf 69.1.JPG",
+        "C:\\Users\\ELCOT\\Downloads\\PlantCare_AI_Full_Project\\PlantCare_AI_Full_Project\\backend\\dataset\\Tomato___Late_blight\\014eee0c-8000-4762-b4b8-63ecc2fadc13___GHLB2ES Leaf 69.1.JPG"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "PlantCare AI",
+  "short_name": "PlantCare AI",
+  "description": "Plant profiles, leaf disease screening, care planner, and bilingual AI assistant.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f8f3",
+  "theme_color": "#174c3c",
+  "icons": []
+}

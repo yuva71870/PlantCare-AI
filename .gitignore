@@ -1,0 +1,14 @@
+.env
+backend/.env
+backend/APL.env
+backend/.venv/
+backend/__pycache__/
+backend/dataset/
+backend/plantcare.db
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+.netlify/
+*.pyc
+*.log
+deploy-*.zip
